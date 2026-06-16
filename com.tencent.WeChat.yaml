@@ -112,10 +112,10 @@ modules:
           - rm -r wechat.deb opt usr
           - patchelf --clear-execstack wechat/libandromeda.so wechat/libowl.so wechat/libvoipCodec.so
       - type: extra-data
-        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.1.4_amd64.deb
-        sha256: b7f5e241a867c1871d886218aa8121444320ad6e2a98190bc445aa5c2ee225e9
+        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.1.7_amd64.deb
+        sha256: 7dd14005331f2f6e9b421d8dd93442d5ddb10c452824722931b3fcdbef439136
         filename: wechat.deb
-        size: 243303884
+        size: 243437570
         only-arches: [x86_64]
         x-checker-data:
           type: debian-repo
@@ -126,10 +126,10 @@ modules:
           is-main-source: true
 
       - type: extra-data
-        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.1.4_arm64.deb
-        sha256: aab985c352dceca23aa1af64aa76d18ad15eb0d7039f1eb83591d06f36e6b194
+        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.1.7_arm64.deb
+        sha256: 4719400223c3235f75aba823b9ec8f210ef6e9242d08f834f52a7dbb07ca5e61
         filename: wechat.deb
-        size: 219584592
+        size: 219674744
         only-arches: [aarch64]
         x-checker-data:
           type: debian-repo
