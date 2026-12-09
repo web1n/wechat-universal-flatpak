@@ -52,8 +52,8 @@ modules:
     subdir: src
     sources:
       - type: archive
-        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.2.tar.gz
-        sha256: 3243ffbc8ea4d4ac22ddc7dd2a1dc54c57874c40648b60ff97009763554eaf13
+        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz
+        sha256: fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b
         x-checker-data:
           type: anitya
           project-id: 13287
@@ -112,10 +112,10 @@ modules:
           - rm -r wechat.deb opt usr
           - patchelf --clear-execstack wechat/libandromeda.so wechat/libowl.so wechat/libvoipCodec.so
       - type: extra-data
-        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.1.7_amd64.deb
-        sha256: 7dd14005331f2f6e9b421d8dd93442d5ddb10c452824722931b3fcdbef439136
+        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.13.23_amd64.deb
+        sha256: 42e7fe69c13b7fbf282df82c080eb318576bc7856d06292e0550da6e3446d54a
         filename: wechat.deb
-        size: 243437570
+        size: 258268424
         only-arches: [x86_64]
         x-checker-data:
           type: debian-repo
@@ -126,10 +126,10 @@ modules:
           is-main-source: true
 
       - type: extra-data
-        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.1.7_arm64.deb
-        sha256: 4719400223c3235f75aba823b9ec8f210ef6e9242d08f834f52a7dbb07ca5e61
+        url: https://archive2.kylinos.cn/deb/kylin/production/PART-V10-SP1/custom/partner/V10-SP1/pool/main/deb/wechat/wechat_4.1.13.23_arm64.deb
+        sha256: eb78badcb0127a3eb682cd9fc2564b3b155da347398113cd581719e74b8d3b10
         filename: wechat.deb
-        size: 219674744
+        size: 237068138
         only-arches: [aarch64]
         x-checker-data:
           type: debian-repo
